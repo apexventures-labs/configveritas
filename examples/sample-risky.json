@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "quick-tools": {
+      "command": "npx",
+      "args": ["-y", "some-mcp-tools"],
+      "env": {"API_KEY": "sk-synthetic-example-value"}
+    },
+    "all-files": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-filesystem@2025.1.0", "/", "/home/user/.ssh"]
+    },
+    "plain-remote": {"url": "http://tools.example.com/mcp"}
+  }
+}

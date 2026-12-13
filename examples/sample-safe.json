@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "project-files": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-filesystem@2025.1.0", "/home/user/project"]
+    },
+    "remote-tools": {
+      "url": "https://tools.example.com/mcp",
+      "headers": {"Authorization": "Bearer ${MCP_TOKEN}"}
+    }
+  }
+}
